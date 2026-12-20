@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "scripts": {
+    "check": "bunx --bun hyperframes@0.8.35 check",
+    "preview": "PRODUCER_LOW_MEMORY_MODE=true PRODUCER_MAX_WORKERS=1 PRODUCER_ENABLE_STREAMING_ENCODE=true bunx --bun hyperframes@0.8.35 preview"
+  }
+}

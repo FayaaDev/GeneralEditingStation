@@ -1,0 +1,10 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Critic-pack image filenames are not API keys."
+regexTarget = "match"
+regexes = ['''2_keys\.jpg.{0,12}3_transitions\.jpg''']

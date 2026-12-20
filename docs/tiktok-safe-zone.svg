@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <title>TikTok safe-zone guide — preview only</title>
+  <desc>Keep essential content inside x 72–900 and y 252–1400. Shaded areas reserve room for the search bar, action buttons, and post text.</desc>
+  <path d="M0 0H1080V1920H0Z M72 252H900V1400H72Z" fill="#cf343d" fill-opacity=".35" fill-rule="evenodd"/>
+  <rect x="72" y="252" width="828" height="1148" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="16 10"/>
+</svg>

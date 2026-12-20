@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "sounds": [
+    {
+      "id": "keyboard.Backspace",
+      "file": "keyboard/Backspace.wav",
+      "duration": 0.201583333,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.Comma",
+      "file": "keyboard/Comma.wav",
+      "duration": 0.30175,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.Delete",
+      "file": "keyboard/Delete.wav",
+      "duration": 0.283645833,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.Digit2",
+      "file": "keyboard/Digit2.wav",
+      "duration": 0.401520833,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.Enter",
+      "file": "keyboard/Enter.wav",
+      "duration": 0.244125,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyA",
+      "file": "keyboard/KeyA.wav",
+      "duration": 0.312791667,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyB",
+      "file": "keyboard/KeyB.wav",
+      "duration": 0.225791667,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyC",
+      "file": "keyboard/KeyC.wav",
+      "duration": 0.229208333,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyD",
+      "file": "keyboard/KeyD.wav",
+      "duration": 0.3559375,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyE",
+      "file": "keyboard/KeyE.wav",
+      "duration": 0.1973125,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyF",
+      "file": "keyboard/KeyF.wav",
+      "duration": 0.280041667,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyG",
+      "file": "keyboard/KeyG.wav",
+      "duration": 0.2488125,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyH",
+      "file": "keyboard/KeyH.wav",
+      "duration": 0.283229167,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyI",
+      "file": "keyboard/KeyI.wav",
+      "duration": 0.258229167,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyJ",
+      "file": "keyboard/KeyJ.wav",
+      "duration": 0.2853125,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyK",
+      "file": "keyboard/KeyK.wav",
+      "duration": 0.197604167,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyL",
+      "file": "keyboard/KeyL.wav",
+      "duration": 0.236625,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyM",
+      "file": "keyboard/KeyM.wav",
+      "duration": 0.30175,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyN",
+      "file": "keyboard/KeyN.wav",
+      "duration": 0.2664375,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyO",
+      "file": "keyboard/KeyO.wav",
+      "duration": 0.2776875,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyP",
+      "file": "keyboard/KeyP.wav",
+      "duration": 0.386458333,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyQ",
+      "file": "keyboard/KeyQ.wav",
+      "duration": 0.241,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyR",
+      "file": "keyboard/KeyR.wav",
+      "duration": 0.191229167,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyS",
+      "file": "keyboard/KeyS.wav",
+      "duration": 0.481020833,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyT",
+      "file": "keyboard/KeyT.wav",
+      "duration": 0.2639375,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyU",
+      "file": "keyboard/KeyU.wav",
+      "duration": 0.247208333,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyV",
+      "file": "keyboard/KeyV.wav",
+      "duration": 0.238166667,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyW",
+      "file": "keyboard/KeyW.wav",
+      "duration": 0.2125,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyX",
+      "file": "keyboard/KeyX.wav",
+      "duration": 0.222729167,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyY",
+      "file": "keyboard/KeyY.wav",
+      "duration": 0.202979167,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.KeyZ",
+      "file": "keyboard/KeyZ.wav",
+      "duration": 0.2315,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.Period",
+      "file": "keyboard/Period.wav",
+      "duration": 0.263979167,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.ShiftLeft",
+      "file": "keyboard/ShiftLeft.wav",
+      "duration": 0.260354167,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "keyboard.Space",
+      "file": "keyboard/Space.wav",
+      "duration": 0.206625,
+      "category": "keyboard",
+      "source": "https://downloads.mechvibes.com/sound-packs/mv-775b90994d9f403e8c9ba263c5595f13/r1-ab27680c.zip",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "marker.highlighter",
+      "file": "marker/highlighter.wav",
+      "duration": 0.3805,
+      "sync": 0,
+      "category": "marker",
+      "source": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "marker.pen",
+      "file": "marker/pen.wav",
+      "duration": 1.2685,
+      "sync": 0,
+      "category": "marker",
+      "source": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-pen-draw.wav",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "transition.whoosh-soft",
+      "file": "transition/whoosh-soft.wav",
+      "duration": 0.25,
+      "sync": 0.099,
+      "category": "transition",
+      "source": "https://raw.githubusercontent.com/wyzowl/sfx-kit/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-soft.wav",
+      "license": "CC0-1.0"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+launcher=${BASH_SOURCE[0]}
+while [[ -L "$launcher" ]]; do
+  directory=$(cd -- "$(dirname -- "$launcher")" && pwd)
+  target=$(readlink "$launcher")
+  if [[ "$target" = /* ]]; then launcher=$target; else launcher="$directory/$target"; fi
+done
+root=$(cd -- "$(dirname -- "$launcher")/.." && pwd)
+exec uv run --project "$root" tiktok "$@"

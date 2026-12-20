@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1080, initial-scale=1">
+  <title>Neutral motion draft</title>
+  <style>
+    *{box-sizing:border-box}
+    :root{--ms-font:sans-serif}
+    html,body,#root{margin:0;width:1080px;height:1920px;overflow:hidden;background:#202124;color:#fff;font-family:var(--ms-font)}
+    #root{position:relative}
+    .clip{position:absolute;inset:0}
+    #draft-text{position:absolute;left:80px;right:80px;top:600px;font-size:80px}
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920" data-format="portrait">
+    <section id="draft-scene" class="clip" data-start="0" data-duration="__DURATION__" data-track-index="1" data-track-kind="graphics" data-visual="text">
+      <h1 id="draft-text" data-object="native-text">DRAFT: AUTHOR NATIVE SCENES</h1>
+    </section>
+    <audio id="narration" src="__AUDIO__" data-start="0" data-duration="__AUDIO_DURATION__" data-volume="1"></audio>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <script>
+    const tl = gsap.timeline({paused:true});
+    tl.from('#draft-text', {opacity:0, y:40, duration:Math.min(0.7, __DURATION__)}, 0);
+    window.__timelines = {main:tl};
+  </script>
+</body>
+</html>

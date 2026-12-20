@@ -1,0 +1,21 @@
+{
+  "name": "editingstation",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test:recording": "bun test tests/recording.test.js",
+    "test:wizard": "bun test tests/wizard.test.ts tests/wizard-ui.test.tsx"
+  },
+  "dependencies": {
+    "@inkjs/ui": "^2.0.0",
+    "ink": "^8.0.0",
+    "react": "^19.3.1"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.5.1",
+    "@types/bun": "^1.4.4",
+    "@types/react": "^19.3.0",
+    "ink-testing-library": "^4.0.0",
+    "typescript": "5.9.3"
+  }
+}
